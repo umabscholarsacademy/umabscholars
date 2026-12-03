@@ -85,3 +85,5 @@ nav a.on{border-color:var(--acc)}
 .faq{max-width:780px;margin:auto}.abt{max-width:780px;margin:auto;text-align:center}
 
 html{scroll-padding-top:88px}
+
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}

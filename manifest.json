@@ -1,0 +1,21 @@
+{
+  "name": "UMAB Scholars Academy",
+  "short_name": "UMAB Scholars",
+  "description": "Matric, FSc, ICS & F.A academy in Khurrianwala",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0B1F4B",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "logo.png",
+      "sizes": "256x256",
+      "type": "image/png"
+    }
+  ]
+}
