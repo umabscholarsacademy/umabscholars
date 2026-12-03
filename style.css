@@ -83,3 +83,5 @@ footer p{margin:0;max-width:38ch}.fg a{display:block;text-decoration:none;paddin
 nav a.on{border-color:var(--acc)}
 .hero.sm{padding:60px 0 90px}.hero.sm .wrap{grid-template-columns:1fr}.hero.sm h1{font-size:clamp(1.9rem,4vw,2.8rem)}
 .faq{max-width:780px;margin:auto}.abt{max-width:780px;margin:auto;text-align:center}
+
+html{scroll-padding-top:88px}
